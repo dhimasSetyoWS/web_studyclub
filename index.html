@@ -1,11 +1,549 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
 	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Document</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Study Club Informatika — Belajar. Bangun. Berkarya.</title>
+	<meta name="description"
+		content="Study Club Informatika adalah komunitas mahasiswa untuk belajar teknologi bersama, dibimbing mentor, dan membangun portofolio nyata: web, mobile, AI, dan keamanan siber.">
+	<link rel="icon"
+		href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+
+	<!-- Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+		rel="stylesheet">
+
+	<!-- Bootstrap & Icons -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+	<!-- Custom styles -->
+	<link href="assets/css/style.css" rel="stylesheet">
+
+	<script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
-	
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -45%" tabindex="0">
+
+	<!-- ============ NAVBAR ============ -->
+	<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+		<div class="container">
+			<a class="navbar-brand" href="#beranda">
+				<span class="brand-mark"><i class="bi bi-braces-asterisk"></i></span>
+				<span class="brand-text">Study Club<small>Informatika</small></span>
+			</a>
+
+			<button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+				data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="navMenu">
+				<ul class="navbar-nav mx-auto gap-lg-1">
+					<li class="nav-item"><a class="nav-link active" href="#beranda">Beranda</a></li>
+					<li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+					<li class="nav-item"><a class="nav-link" href="#divisi">Divisi</a></li>
+					<li class="nav-item"><a class="nav-link" href="#kegiatan">Kegiatan</a></li>
+					<li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+				</ul>
+				<a href="#kontak" class="btn btn-brand d-none d-lg-inline-flex align-items-center gap-2">
+					<i class="bi bi-rocket-takeoff"></i> Gabung
+				</a>
+				<a href="#kontak" class="btn btn-brand w-100 mt-3 d-lg-none">Gabung Sekarang</a>
+			</div>
+		</div>
+	</nav>
+
+	<!-- ============ HERO ============ -->
+	<header class="hero" id="beranda">
+		<div class="container">
+			<div class="row align-items-center g-5">
+				<div class="col-lg-6">
+					<span class="pill reveal">
+						<span class="dot"></span> Komunitas mahasiswa informatika
+					</span>
+
+					<h1 class="mt-4 reveal d1">Belajar. Bangun.<br><span class="text-gradient">Berkarya.</span></h1>
+
+					<p class="lead mt-3 reveal d2">
+						Study Club Informatika adalah ruang bagi mahasiswa untuk belajar teknologi bersama,
+						dibimbing mentor, dan membangun portofolio nyata — dari web, mobile, AI, hingga
+						keamanan siber.
+					</p>
+
+					<div class="d-flex flex-wrap gap-2 mt-4 reveal d3">
+						<a href="#kontak" class="btn btn-brand"><i class="bi bi-rocket-takeoff me-1"></i> Gabung
+							Sekarang</a>
+						<a href="#divisi" class="btn btn-ghost">Lihat Divisi <i class="bi bi-arrow-right ms-1"></i></a>
+					</div>
+
+					<div class="d-flex flex-wrap align-items-center gap-2 mt-4 text-muted small reveal d4">
+						<i class="bi bi-check2-circle text-success"></i> Gratis
+						<span class="opacity-50">•</span> Terbuka untuk semua angkatan
+						<span class="opacity-50">•</span> Tanpa syarat pengalaman
+					</div>
+				</div>
+
+				<div class="col-lg-6">
+					<div class="hero-visual reveal d2">
+						<div class="code-window">
+							<div class="code-bar">
+								<span class="dot red"></span>
+								<span class="dot yellow"></span>
+								<span class="dot green"></span>
+								<span class="code-title">study-club.js</span>
+							</div>
+							<pre class="code-body"><code><span class="tok-key">const</span> <span class="tok-var">studyClub</span> = {
+  <span class="tok-prop">nama</span>: <span class="tok-str">"Informatika"</span>,
+  <span class="tok-prop">misi</span>: <span class="tok-str">"Belajar, bangun, berkarya"</span>,
+  <span class="tok-prop">divisi</span>: [<span class="tok-str">"Web"</span>, <span class="tok-str">"Mobile"</span>, <span class="tok-str">"AI"</span>, <span class="tok-str">"Security"</span>],
+  <span class="tok-prop">terbuka</span>: <span class="tok-bool">true</span>
+};
+
+<span class="tok-fn">join</span>(studyClub); <span class="tok-com">// siap gabung? 🚀</span></code></pre>
+						</div>
+						<div class="float-chip chip-1"><i class="bi bi-people-fill"></i> 120+ anggota aktif</div>
+						<div class="float-chip chip-2"><i class="bi bi-code-square"></i> 40+ proyek nyata</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- ============ STATS ============ -->
+	<section class="stats-wrap" aria-label="Statistik komunitas">
+		<div class="container">
+			<div class="stats-card reveal">
+				<div class="row stats-row g-4">
+					<div class="col-6 col-lg-3">
+						<div class="stat text-center px-2">
+							<h3 data-count="120" data-suffix="+">120+</h3>
+							<p>Anggota Aktif</p>
+						</div>
+					</div>
+					<div class="col-6 col-lg-3">
+						<div class="stat text-center px-2">
+							<h3 data-count="6" data-suffix="">6</h3>
+							<p>Divisi Belajar</p>
+						</div>
+					</div>
+					<div class="col-6 col-lg-3">
+						<div class="stat text-center px-2">
+							<h3 data-count="40" data-suffix="+">40+</h3>
+							<p>Proyek Selesai</p>
+						</div>
+					</div>
+					<div class="col-6 col-lg-3">
+						<div class="stat text-center px-2">
+							<h3 data-count="25" data-suffix="+">25+</h3>
+							<p>Workshop / Tahun</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ TENTANG ============ -->
+	<section class="section" id="tentang">
+		<div class="container">
+			<div class="row align-items-center g-5">
+				<div class="col-lg-6 order-lg-2">
+					<div class="about-grid reveal">
+						<div class="about-tile accent">
+							<i class="bi bi-people-fill"></i>
+							<h6>Belajar Bareng</h6>
+							<p>Diskusi dan praktik rutin setiap pekan.</p>
+						</div>
+						<div class="about-tile">
+							<i class="bi bi-person-workspace"></i>
+							<h6>Mentor</h6>
+							<p>Pendampingan dari kakak tingkat dan alumni.</p>
+						</div>
+						<div class="about-tile">
+							<i class="bi bi-kanban"></i>
+							<h6>Proyek Nyata</h6>
+							<p>Bangun portofolio sejak semester awal.</p>
+						</div>
+						<div class="about-tile">
+							<i class="bi bi-diagram-3"></i>
+							<h6>Networking</h6>
+							<p>Kenalan dengan teman sefrekuensi.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-6 order-lg-1">
+					<span class="eyebrow reveal">Tentang Kami</span>
+					<h2 class="section-title reveal d1">
+						Tempat tumbuh <span class="text-gradient">bareng</span> untuk calon talenta digital.
+					</h2>
+					<p class="section-sub mt-3 reveal d2">
+						Study Club Informatika adalah komunitas belajar mahasiswa yang percaya bahwa
+						cara terbaik untuk paham teknologi adalah dengan mempraktikkannya bersama.
+						Kami rutin mengadakan kelas, mentoring, dan proyek kolaboratif.
+					</p>
+
+					<ul class="check-list reveal d3">
+						<li><i class="bi bi-check-circle-fill"></i><span>Kelas dan mentoring rutin setiap Sabtu.</span>
+						</li>
+						<li><i class="bi bi-check-circle-fill"></i><span>Materi praktis: dari dasar sampai proyek
+								akhir.</span></li>
+						<li><i class="bi bi-check-circle-fill"></i><span>Lingkungan suportif untuk bertanya tanpa takut
+								salah.</span></li>
+						<li><i class="bi bi-check-circle-fill"></i><span>Kesempatan ikut lomba, hackathon, dan studi
+								banding.</span></li>
+					</ul>
+
+					<a href="#kegiatan" class="btn btn-ghost reveal d4">Lihat kegiatan <i
+							class="bi bi-arrow-right ms-1"></i></a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ DIVISI ============ -->
+	<section class="section section-soft" id="divisi">
+		<div class="container">
+			<div class="row justify-content-between align-items-end g-3 mb-5">
+				<div class="col-lg-7">
+					<span class="eyebrow reveal">Divisi</span>
+					<h2 class="section-title reveal d1">
+						Pilih jalur yang paling <span class="text-gradient">kamu minati</span>.
+					</h2>
+				</div>
+				<div class="col-lg-5">
+					<p class="section-sub mb-0 reveal d2">
+						Tidak perlu memilih dari awal — kamu bisa ikut kelas lintas divisi kapan saja.
+					</p>
+				</div>
+			</div>
+
+			<div class="row g-4">
+				<div class="col-md-6 col-lg-4">
+					<div class="divisi-card reveal">
+						<div class="icon-box"><i class="bi bi-code-slash"></i></div>
+						<h5>Web Development</h5>
+						<p>Bangun website modern dari nol — mulai dari HTML, CSS, JavaScript, sampai framework.</p>
+						<span class="tag">HTML &amp; CSS</span><span class="tag">JavaScript</span><span
+							class="tag">React</span>
+					</div>
+				</div>
+
+				<div class="col-md-6 col-lg-4">
+					<div class="divisi-card reveal d1">
+						<div class="icon-box"><i class="bi bi-phone"></i></div>
+						<h5>Mobile Development</h5>
+						<p>Rancang dan kembangkan aplikasi Android maupun iOS yang siap dipakai.</p>
+						<span class="tag">Flutter</span><span class="tag">Kotlin</span><span class="tag">Swift</span>
+					</div>
+				</div>
+
+				<div class="col-md-6 col-lg-4">
+					<div class="divisi-card reveal d2">
+						<div class="icon-box"><i class="bi bi-cpu"></i></div>
+						<h5>AI &amp; Data Science</h5>
+						<p>Olah data, latih model, dan ubah data menjadi insight yang berguna.</p>
+						<span class="tag">Python</span><span class="tag">Machine Learning</span><span
+							class="tag">Pandas</span>
+					</div>
+				</div>
+
+				<div class="col-md-6 col-lg-4">
+					<div class="divisi-card reveal">
+						<div class="icon-box"><i class="bi bi-shield-lock"></i></div>
+						<h5>Cyber Security</h5>
+						<p>Pelajari dasar keamanan siber, ethical hacking, dan latihan CTF bersama.</p>
+						<span class="tag">Linux</span><span class="tag">Networking</span><span class="tag">CTF</span>
+					</div>
+				</div>
+
+				<div class="col-md-6 col-lg-4">
+					<div class="divisi-card reveal d1">
+						<div class="icon-box"><i class="bi bi-trophy"></i></div>
+						<h5>Competitive Programming</h5>
+						<p>Asah logika dan algoritma untuk siap bersaing di olimpiade pemrograman.</p>
+						<span class="tag">Algoritma</span><span class="tag">Struktur Data</span><span
+							class="tag">C++</span>
+					</div>
+				</div>
+
+				<div class="col-md-6 col-lg-4">
+					<div class="divisi-card reveal d2">
+						<div class="icon-box"><i class="bi bi-palette"></i></div>
+						<h5>UI/UX Design</h5>
+						<p>Rancang antarmuka yang cantik dan mudah dipakai, berbasis riset pengguna.</p>
+						<span class="tag">Figma</span><span class="tag">User Research</span><span
+							class="tag">Prototyping</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ KEGIATAN ============ -->
+	<section class="section" id="kegiatan">
+		<div class="container">
+			<div class="row justify-content-between align-items-end g-3 mb-4">
+				<div class="col-lg-7">
+					<span class="eyebrow reveal">Kegiatan</span>
+					<h2 class="section-title reveal d1">Agenda terdekat <span class="text-gradient">di study
+							club</span>.</h2>
+				</div>
+				<div class="col-lg-5">
+					<p class="section-sub mb-0 reveal d2">Terbuka untuk anggota dan mahasiswa yang ingin coba ikut
+						kelas.</p>
+				</div>
+			</div>
+
+			<div class="schedule-bar reveal mb-4">
+				<i class="bi bi-calendar-week"></i>
+				<div class="flex-grow-1">
+					<h6 class="mb-0 fw-bold text-white">Kelas Rutin</h6>
+					<p class="mb-0 small schedule-note">Setiap Sabtu, 09.00–12.00 WIB · Lab Komputer 2.3</p>
+				</div>
+				<a href="#kontak" class="btn btn-brand btn-sm">Tanya Jadwal</a>
+			</div>
+
+			<div class="row g-3">
+				<div class="col-md-6 col-lg-4">
+					<div class="event-card reveal">
+						<div class="event-date">
+							<span class="d">12</span>
+							<span class="m">Des</span>
+						</div>
+						<div>
+							<h6>Workshop: Website Portofolio dengan Bootstrap</h6>
+							<div class="event-meta">
+								<span><i class="bi bi-clock me-1"></i>09.00 WIB</span>
+								<span><i class="bi bi-geo-alt me-1"></i>Lab 2.3</span>
+							</div>
+							<span class="tag mt-2">Pemula</span>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-6 col-lg-4">
+					<div class="event-card reveal d1">
+						<div class="event-date">
+							<span class="d">19</span>
+							<span class="m">Des</span>
+						</div>
+						<div>
+							<h6>Sharing Session: Roadmap Karier di Dunia Tech</h6>
+							<div class="event-meta">
+								<span><i class="bi bi-clock me-1"></i>13.00 WIB</span>
+								<span><i class="bi bi-geo-alt me-1"></i>Aula FK</span>
+							</div>
+							<span class="tag mt-2">Semua</span>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-6 col-lg-4">
+					<div class="event-card reveal d2">
+						<div class="event-date">
+							<span class="d">10</span>
+							<span class="m">Jan</span>
+						</div>
+						<div>
+							<h6>Mini Hackathon: Solusi untuk Masalah Nyata</h6>
+							<div class="event-meta">
+								<span><i class="bi bi-clock me-1"></i>08.00 WIB</span>
+								<span><i class="bi bi-geo-alt me-1"></i>Lab 2.1</span>
+							</div>
+							<span class="tag mt-2">Tim</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ CTA ============ -->
+	<section class="section pt-0">
+		<div class="container">
+			<div class="cta reveal">
+				<h2 class="mb-3">Siap mulai perjalananmu di dunia teknologi?</h2>
+				<p class="mb-4 mx-auto cta-sub">
+					Gabung bersama 120+ mahasiswa informatika lainnya. Belajar, bangun proyek,
+					dan tumbuh bareng.
+				</p>
+				<div class="d-flex flex-wrap gap-2 justify-content-center">
+					<a href="#kontak" class="btn btn-light fw-semibold px-4">Daftar Sekarang</a>
+					<a href="#divisi" class="btn btn-outline-light px-4">Jelajahi Divisi</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ KONTAK ============ -->
+	<section class="section section-soft" id="kontak">
+		<div class="container">
+			<div class="row g-5">
+				<div class="col-lg-5">
+					<span class="eyebrow reveal">Kontak</span>
+					<h2 class="section-title reveal d1">
+						Ada pertanyaan? <span class="text-gradient">Sapa kami.</span>
+					</h2>
+					<p class="section-sub mt-3 reveal d2">
+						Isi formulir di samping atau hubungi kami lewat kanal di bawah.
+						Kami biasanya membalas dalam 1×24 jam.
+					</p>
+
+					<div class="mt-4 reveal d3">
+						<div class="info-item">
+							<div class="info-icon"><i class="bi bi-envelope"></i></div>
+							<div>
+								<h6>Email</h6>
+								<a href="mailto:hello@studyclubinformatika.id">hello@studyclubinformatika.id</a>
+							</div>
+						</div>
+						<div class="info-item">
+							<div class="info-icon"><i class="bi bi-instagram"></i></div>
+							<div>
+								<h6>Instagram</h6>
+								<a href="https://instagram.com" target="_blank"
+									rel="noopener">@studyclub.informatika</a>
+							</div>
+						</div>
+						<div class="info-item">
+							<div class="info-icon"><i class="bi bi-geo-alt"></i></div>
+							<div>
+								<h6>Lokasi</h6>
+								<p>Gedung Fakultas Ilmu Komputer, Lab 2.3<br>Kampus Utama</p>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-7">
+					<div class="contact-card reveal d2">
+						<div id="formAlert" class="alert alert-success d-none" role="alert"></div>
+
+						<form id="contactForm" class="row g-3" novalidate>
+							<div class="col-md-6">
+								<label for="nama" class="form-label">Nama Lengkap</label>
+								<input type="text" class="form-control" id="nama" placeholder="Nama kamu" required>
+								<div class="invalid-feedback">Mohon isi nama kamu.</div>
+							</div>
+							<div class="col-md-6">
+								<label for="email" class="form-label">Email</label>
+								<input type="email" class="form-control" id="email" placeholder="nama@email.com"
+									required>
+								<div class="invalid-feedback">Masukkan email yang valid.</div>
+							</div>
+							<div class="col-12">
+								<label for="minat" class="form-label">Divisi yang Diminati</label>
+								<select class="form-select" id="minat" required>
+									<option value="" selected disabled>Pilih divisi...</option>
+									<option>Web Development</option>
+									<option>Mobile Development</option>
+									<option>AI &amp; Data Science</option>
+									<option>Cyber Security</option>
+									<option>Competitive Programming</option>
+									<option>UI/UX Design</option>
+									<option>Masih bingung, mau tanya dulu</option>
+								</select>
+								<div class="invalid-feedback">Silakan pilih divisi.</div>
+							</div>
+							<div class="col-12">
+								<label for="pesan" class="form-label">Pesan</label>
+								<textarea class="form-control" id="pesan" rows="4"
+									placeholder="Tulis pertanyaan atau perkenalan singkat..." required></textarea>
+								<div class="invalid-feedback">Mohon tulis pesanmu.</div>
+							</div>
+							<div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-2 mt-2">
+								<small class="text-muted"><i class="bi bi-shield-check me-1"></i>Datamu aman dan tidak
+									dibagikan.</small>
+								<button type="submit" class="btn btn-brand"><i class="bi bi-send me-1"></i> Kirim
+									Pesan</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ============ FOOTER ============ -->
+	<footer class="footer">
+		<div class="container">
+			<div class="row g-4">
+				<div class="col-lg-4">
+					<a class="navbar-brand mb-3" href="#beranda">
+						<span class="brand-mark"><i class="bi bi-braces-asterisk"></i></span>
+						<span class="brand-text">Study Club<small>Informatika</small></span>
+					</a>
+					<p class="small mt-3 footer-desc">
+						Komunitas mahasiswa informatika untuk belajar, membangun proyek,
+						dan berkarya bersama.
+					</p>
+					<div class="footer-social mt-3">
+						<a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+						<a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+						<a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+						<a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+					</div>
+				</div>
+
+				<div class="col-6 col-lg-2">
+					<h6>Navigasi</h6>
+					<ul class="footer-links">
+						<li><a href="#beranda">Beranda</a></li>
+						<li><a href="#tentang">Tentang</a></li>
+						<li><a href="#divisi">Divisi</a></li>
+						<li><a href="#kegiatan">Kegiatan</a></li>
+						<li><a href="#kontak">Kontak</a></li>
+					</ul>
+				</div>
+
+				<div class="col-6 col-lg-3">
+					<h6>Divisi</h6>
+					<ul class="footer-links">
+						<li><a href="#divisi">Web Development</a></li>
+						<li><a href="#divisi">Mobile Development</a></li>
+						<li><a href="#divisi">AI &amp; Data Science</a></li>
+						<li><a href="#divisi">Cyber Security</a></li>
+						<li><a href="#divisi">UI/UX Design</a></li>
+					</ul>
+				</div>
+
+				<div class="col-lg-3">
+					<h6>Kontak</h6>
+					<ul class="footer-links">
+						<li><a href="mailto:hello@studyclubinformatika.id"><i
+									class="bi bi-envelope me-2"></i>hello@studyclubinformatika.id</a></li>
+						<li><a href="https://instagram.com" target="_blank" rel="noopener"><i
+									class="bi bi-instagram me-2"></i>@studyclub.informatika</a></li>
+						<li class="footer-location"><i class="bi bi-geo-alt me-2"></i>Lab 2.3, Fakultas Ilmu Komputer
+						</li>
+					</ul>
+				</div>
+			</div>
+
+			<div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+				<span>© <span id="year">2026</span> Study Club Informatika. All rights reserved.</span>
+				<span>Dibuat dengan <i class="bi bi-heart-fill text-danger"></i> dan Bootstrap 5.</span>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Back to top -->
+	<button id="toTop" type="button" aria-label="Kembali ke atas">
+		<i class="bi bi-arrow-up"></i>
+	</button>
+
+	<!-- Bootstrap JS -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="assets/js/script.js"></script>
 </body>
+
+</html>
+>
+
+</html>>
 </html>
